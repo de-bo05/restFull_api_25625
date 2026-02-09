@@ -1,0 +1,3 @@
+com\example\restaurant\RestaurantApplication.class
+com\example\restaurant\controller\MenuItemController.class
+com\example\restaurant\model\MenuItem.class

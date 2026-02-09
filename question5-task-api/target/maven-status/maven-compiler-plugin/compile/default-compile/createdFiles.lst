@@ -1,0 +1,3 @@
+com\example\task\model\Task.class
+main\java\com\example\task\TaskApplication.class
+com\example\task\controller\TaskController.class
